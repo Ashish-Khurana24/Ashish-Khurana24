@@ -1,15 +1,20 @@
 <div align="center">
 
-# Ashish Kumar
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:00C6FF&height=180&section=header&text=Ashish%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Computing%20%7C%20AWS%20%7C%20DevOps&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
-**Cloud Computing Enthusiast &nbsp;|&nbsp; AWS Certified &nbsp;|&nbsp; DevOps Learner**
+<img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=20&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=Cloud+Computing+Enthusiast;AWS+Cloud+Practitioner+Certified;Learning+Docker+%7C+CI%2FCD+%7C+Kubernetes;Aspiring+Cloud+%26+DevOps+Engineer" alt="Typing SVG" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-539599316/)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ashishkhurana676@gmail.com)
+<br>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-539599316/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashishkhurana676@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=Ashish-Khurana24&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS)](https://github.com/Ashish-Khurana24)
 
 </div>
 
 <br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A66C2,100:00C6FF&height=2&width=100%25" width="100%"/>
 
 ## About Me
 
@@ -109,5 +114,13 @@ Docker (advanced) · CI/CD Pipelines · Kubernetes · Infrastructure automation 
 
 ## Connect With Me
 
-📧 [ashishkhurana676@gmail.com](mailto:ashishkhurana676@gmail.com)
-💼 [linkedin.com/in/ashish-kumar-539599316](https://www.linkedin.com/in/ashish-kumar-539599316/)
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-539599316/)
+[![Gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashishkhurana676@gmail.com)
+
+<br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0A66C2&height=100&section=footer" width="100%"/>
+
+</div>
